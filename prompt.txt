@@ -1,0 +1,9 @@
+Please write a web application. It should use docker for containers. It should use postrgres for the normalized database. It should node and express for backend. It should use react for front end. It should use nginx as a reverse proxy. it should use certbot to secure it. The domain name is teacherhome.org It should allow teachers to write various types of hall passes for students. It should have a login for teachers. It should allow login for students.  
+
+It should allow for a teacher to make a pass for a student or for a student to request a pass from a teacher. 
+
+it should store in db all pass instances. it should allow for teachers to know what students are currently authorized to be in hallways. 
+
+Then teachers could click something to show student has returned. 
+It should have a dashboard to show all students currently in hallway with easy way to to click to say they came back to class.  
+
