@@ -1,0 +1,24 @@
+name: Backend bcrypt smoke test
+
+on:
+  push:
+    paths:
+      - 'backend/**'
+  pull_request:
+    paths:
+      - 'backend/**'
+
+jobs:
+  build-and-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Build backend Docker image
+        run: |
+          docker build -f backend/Dockerfile -t teacherhome-backend:ci backend
+
+      - name: Run bcrypt smoke test inside image
+        run: |
+          docker run --rm teacherhome-backend:ci node test/bcrypt-smoke.js
